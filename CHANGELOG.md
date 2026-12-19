@@ -30,3 +30,11 @@ Background removal: files now come from GitHub, and the page says why if it fail
 إزالة الخلفية: الملفات تأتي الآن من GitHub، وتوضح الصفحة السبب عند الفشل.
 
 sha256 `31b140df7ad8958a6f13750d301a9a633533cfee437c0eb4ea6fc426bd403e14`
+
+## 1.0.5
+
+Photo page: shows the exact reason if the background remover fails.
+
+صفحة الصور: تعرض السبب الدقيق إذا فشلت إزالة الخلفية.
+
+sha256 `61e4c3731da63c8c6f73d09180707f8cf81e72a7eecdf2cea643a4d51fca9257`
