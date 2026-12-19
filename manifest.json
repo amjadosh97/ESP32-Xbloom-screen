@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.2",
+ "version": "1.0.3",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.2.ota.bin",
-    "md5": "11b7cb01ef0b17259bca3a9c9b208079",
-    "summary": "Recipe photos: add a photo of the bean bag to any recipe from the phone page (Add photo, Change photo, Remove photo). The background is removed and the photo is made small on your phone, so every photo is the same size. Photos show on the recipe tiles and details. The screen also checks for updates after waking from sleep.\n||\nصور الوصفات: أضف صورة كيس البن لأي وصفة من صفحة الهاتف (أضف صورة، غيّر الصورة، احذف الصورة). تُزال الخلفية ويُصغَّر حجم الصورة على هاتفك، فكل الصور بنفس الحجم. تظهر الصور على بطاقات الوصفات وفي التفاصيل. كما تبحث الشاشة عن التحديثات بعد الاستيقاظ من النوم."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.3.ota.bin",
+    "md5": "f5a44f314810d82001931b85e91ecf74",
+    "summary": "Recipe photos: removing the background now works on iPhone, and shows how much of the remover has downloaded.\n||\nصور الوصفات: إزالة الخلفية تعمل الآن على الآيفون، مع عرض نسبة تحميل أداة الإزالة."
    }
   }
  ]

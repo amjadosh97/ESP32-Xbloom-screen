@@ -14,3 +14,11 @@ Recipe photos: add a photo of the bean bag to any recipe from the phone page (Ad
 صور الوصفات: أضف صورة كيس البن لأي وصفة من صفحة الهاتف (أضف صورة، غيّر الصورة، احذف الصورة). تُزال الخلفية ويُصغَّر حجم الصورة على هاتفك، فكل الصور بنفس الحجم. تظهر الصور على بطاقات الوصفات وفي التفاصيل. كما تبحث الشاشة عن التحديثات بعد الاستيقاظ من النوم.
 
 sha256 `90d0e8ab5ed74cb171110d2eab938852fcc21d567ec9ed6be7de58f6e40bec3e`
+
+## 1.0.3
+
+Recipe photos: removing the background now works on iPhone, and shows how much of the remover has downloaded.
+
+صور الوصفات: إزالة الخلفية تعمل الآن على الآيفون، مع عرض نسبة تحميل أداة الإزالة.
+
+sha256 `9d2e65b71572c23dee9c33fe76247b661deb16d4e6fd1a1a54f161ac3ce122e8`
