@@ -21,4 +21,4 @@ asks you first; nothing is installed until you tap **Update now**.
 - **Safe timing.** Updates are blocked while the machine is grinding or brewing,
   and a failed download changes nothing.
 
-Releases contain only the signed update image and `manifest.json`.
+This repository holds only `manifest.json` and the signed update images in `firmware/`.
