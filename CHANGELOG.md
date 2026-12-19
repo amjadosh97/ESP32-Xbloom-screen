@@ -1,8 +1,8 @@
 
 ## 1.0.0
 
-First release with online updates.
+First release with online updates. The tap that wakes the screen from sleep no longer opens a recipe.
 
 أول إصدار يدعم التحديث عبر الإنترنت.
 
-sha256 `26a4e08c9f98ab779eacf35383a5c09ba7799709d6dda47c44cbf1f6a17011b2`
+sha256 `e3073e5690308bd35840b9a15cf5895427eec620d42169524a7d049ac6d3daab`
