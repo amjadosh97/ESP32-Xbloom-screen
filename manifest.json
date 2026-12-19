@@ -6,7 +6,7 @@
    "chipFamily": "ESP32-S3",
    "ota": {
     "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/test/firmware/xbloom-screen-1.0.1.ota.bin",
-    "md5": "41b519ca7d80001f30ac3d6328ab4ead",
+    "md5": "6544b054f3d28eb5b281093d73099afa",
     "summary": "Test update: checks that online updates work. No other changes.\n||\nتحديث تجريبي للتأكد من عمل التحديثات عبر الإنترنت. لا تغييرات أخرى."
    }
   }
