@@ -1,0 +1,14 @@
+{
+ "name": "xBloom Screen",
+ "version": "1.0.2",
+ "builds": [
+  {
+   "chipFamily": "ESP32-S3",
+   "ota": {
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/claude/project-thread-dxlgwa/firmware/xbloom-screen-1.0.2.ota.bin",
+    "md5": "11b7cb01ef0b17259bca3a9c9b208079",
+    "summary": "Test build 1.0.2: recipe photos.\n||\nنسخة تجريبية 1.0.2: صور الوصفات."
+   }
+  }
+ ]
+}
