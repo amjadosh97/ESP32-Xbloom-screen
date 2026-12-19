@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.3",
+ "version": "1.0.4",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.3.ota.bin",
-    "md5": "f5a44f314810d82001931b85e91ecf74",
-    "summary": "Recipe photos: removing the background now works on iPhone, and shows how much of the remover has downloaded.\n||\nصور الوصفات: إزالة الخلفية تعمل الآن على الآيفون، مع عرض نسبة تحميل أداة الإزالة."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.4.ota.bin",
+    "md5": "9a9fd78d33956aec1564700fc6233fc4",
+    "summary": "Background removal: files now come from GitHub, and the page says why if it fails.\n||\nإزالة الخلفية: الملفات تأتي الآن من GitHub، وتوضح الصفحة السبب عند الفشل."
    }
   }
  ]

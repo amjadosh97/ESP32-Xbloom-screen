@@ -22,3 +22,11 @@ Recipe photos: removing the background now works on iPhone, and shows how much o
 صور الوصفات: إزالة الخلفية تعمل الآن على الآيفون، مع عرض نسبة تحميل أداة الإزالة.
 
 sha256 `9d2e65b71572c23dee9c33fe76247b661deb16d4e6fd1a1a54f161ac3ce122e8`
+
+## 1.0.4
+
+Background removal: files now come from GitHub, and the page says why if it fails.
+
+إزالة الخلفية: الملفات تأتي الآن من GitHub، وتوضح الصفحة السبب عند الفشل.
+
+sha256 `31b140df7ad8958a6f13750d301a9a633533cfee437c0eb4ea6fc426bd403e14`
