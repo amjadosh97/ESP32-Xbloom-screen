@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.0",
+ "version": "1.0.1",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.0.ota.bin",
-    "md5": "4e56cbd64d3f977d34a0f6f56426db62",
-    "summary": "First release with online updates.\n||\nأول إصدار يدعم التحديث عبر الإنترنت."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/test/firmware/xbloom-screen-1.0.1.ota.bin",
+    "md5": "41b519ca7d80001f30ac3d6328ab4ead",
+    "summary": "Test update: checks that online updates work. No other changes.\n||\nتحديث تجريبي للتأكد من عمل التحديثات عبر الإنترنت. لا تغييرات أخرى."
    }
   }
  ]
