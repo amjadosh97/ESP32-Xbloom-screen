@@ -78,3 +78,11 @@ Make and edit recipes on the screen itself: slide across a card to set each valu
 أنشئ الوصفات وعدّلها على الشاشة نفسها: اسحب على البطاقة لضبط كل قيمة، أو اضغط الرقم لكتابته. زر تعديل في تفاصيل الوصفة، وإضافة وصفة > أنشئها هنا.
 
 sha256 `d56cb45e4d4b57723db1baeacb008a3e09b804af445edd25dfde0475cf1bf6e4`
+
+## 1.0.13
+
+Brewing animation: a dripper fills with grounds while grinding and with water while pouring. The ring is one smooth circle, and the grind shows beans and grind size.
+
+حركة أثناء التحضير: القمع يمتلئ بالبن وقت الطحن وبالماء وقت الصبّ. الحلقة صارت دائرة واحدة متصلة، ووقت الطحن تظهر كمية البن ودرجة الطحن.
+
+sha256 `aa6b1fa36fe388ff52c0b3f953db95078b3411e13f7fd50d5b3841d3258e42e8`
