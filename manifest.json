@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.7",
+ "version": "1.0.8",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.7.ota.bin",
-    "md5": "36463acc91b0bc63ac211f6ed1a727fc",
-    "summary": "Online updates download about 8x faster.\n||\nتحميل التحديثات أسرع بحوالي 8 مرات."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.8.ota.bin",
+    "md5": "395524ff572d2ab310386f7d163b7810",
+    "summary": "You can now edit your recipes from the phone page: tap Edit on any recipe.\n||\nيمكنك الآن تعديل وصفاتك من صفحة الهاتف: اضغط تعديل على أي وصفة."
    }
   }
  ]

@@ -46,3 +46,11 @@ Online updates download about 8x faster.
 تحميل التحديثات أسرع بحوالي 8 مرات.
 
 sha256 `c4d00751cfacfe7317df5f28d8f1ec82a35e55814c7a9d20175c39d505845b2e`
+
+## 1.0.8
+
+You can now edit your recipes from the phone page: tap Edit on any recipe.
+
+يمكنك الآن تعديل وصفاتك من صفحة الهاتف: اضغط تعديل على أي وصفة.
+
+sha256 `8c866957771030e83f48660f1d35e9212a66a45c5bf8457043e13e156debbcee`
