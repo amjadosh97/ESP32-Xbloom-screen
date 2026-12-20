@@ -1,0 +1,14 @@
+{
+ "name": "xBloom Screen",
+ "version": "1.0.11",
+ "builds": [
+  {
+   "chipFamily": "ESP32-S3",
+   "ota": {
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/claude/project-thread-r07wtb/test/xbloom-screen-drip-test.ota.bin",
+    "md5": "dd6fc34230a76dc6762e837f49e4efd4",
+    "summary": "TEST build: brewing animation (dripper).\n||\nنسخة تجريبية: حركة القمع أثناء التحضير."
+   }
+  }
+ ]
+}
