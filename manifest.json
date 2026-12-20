@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.9",
+ "version": "1.0.10",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.9.ota.bin",
-    "md5": "31f6e7f19e62ba62de762a384c462734",
-    "summary": "Reorder recipes on the phone page (drag or arrows), Wi-Fi settings no longer jump to the xBloom step, Factory reset in Software, up to 50 recipes.\n||\nترتيب الوصفات من صفحة الهاتف (بالسحب أو الأسهم)، إعدادات الواي فاي لم تعد تنتقل إلى خطوة xBloom، إعادة تهيئة المصنع في البرنامج، حتى 50 وصفة."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.10.ota.bin",
+    "md5": "9c5c0e82884b9411b4fbf08704f56614",
+    "summary": "New recipe form on the phone page: slide across a card to set each value, like the xBloom app.\n||\nنموذج وصفة جديد في صفحة الهاتف: اسحب على البطاقة لضبط كل قيمة، مثل تطبيق xBloom."
    }
   }
  ]

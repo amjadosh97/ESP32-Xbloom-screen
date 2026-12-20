@@ -62,3 +62,11 @@ Reorder recipes on the phone page (drag or arrows), Wi-Fi settings no longer jum
 ترتيب الوصفات من صفحة الهاتف (بالسحب أو الأسهم)، إعدادات الواي فاي لم تعد تنتقل إلى خطوة xBloom، إعادة تهيئة المصنع في البرنامج، حتى 50 وصفة.
 
 sha256 `8b6388fb63dbb03339c2b9a8b87601b67958a3e42f6d85d8c4ae630f128b8866`
+
+## 1.0.10
+
+New recipe form on the phone page: slide across a card to set each value, like the xBloom app.
+
+نموذج وصفة جديد في صفحة الهاتف: اسحب على البطاقة لضبط كل قيمة، مثل تطبيق xBloom.
+
+sha256 `ef8ff4c5fd2f6f79dcff81d10a4f616effc1446cf18f77ab0f3cd3347ba53155`
