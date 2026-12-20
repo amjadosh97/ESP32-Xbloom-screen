@@ -54,3 +54,11 @@ You can now edit your recipes from the phone page: tap Edit on any recipe.
 يمكنك الآن تعديل وصفاتك من صفحة الهاتف: اضغط تعديل على أي وصفة.
 
 sha256 `8c866957771030e83f48660f1d35e9212a66a45c5bf8457043e13e156debbcee`
+
+## 1.0.9
+
+Reorder recipes on the phone page (drag or arrows), Wi-Fi settings no longer jump to the xBloom step, Factory reset in Software, up to 50 recipes.
+
+ترتيب الوصفات من صفحة الهاتف (بالسحب أو الأسهم)، إعدادات الواي فاي لم تعد تنتقل إلى خطوة xBloom، إعادة تهيئة المصنع في البرنامج، حتى 50 وصفة.
+
+sha256 `8b6388fb63dbb03339c2b9a8b87601b67958a3e42f6d85d8c4ae630f128b8866`
