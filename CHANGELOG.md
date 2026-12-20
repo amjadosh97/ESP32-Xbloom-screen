@@ -70,3 +70,11 @@ New recipe form on the phone page: slide across a card to set each value, like t
 نموذج وصفة جديد في صفحة الهاتف: اسحب على البطاقة لضبط كل قيمة، مثل تطبيق xBloom.
 
 sha256 `ef8ff4c5fd2f6f79dcff81d10a4f616effc1446cf18f77ab0f3cd3347ba53155`
+
+## 1.0.12
+
+Make and edit recipes on the screen itself: slide across a card to set each value, tap the number to type it. Edit button on recipe details; Add recipe > Make it here.
+
+أنشئ الوصفات وعدّلها على الشاشة نفسها: اسحب على البطاقة لضبط كل قيمة، أو اضغط الرقم لكتابته. زر تعديل في تفاصيل الوصفة، وإضافة وصفة > أنشئها هنا.
+
+sha256 `d56cb45e4d4b57723db1baeacb008a3e09b804af445edd25dfde0475cf1bf6e4`
