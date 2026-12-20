@@ -38,3 +38,11 @@ Photo page: shows the exact reason if the background remover fails.
 صفحة الصور: تعرض السبب الدقيق إذا فشلت إزالة الخلفية.
 
 sha256 `61e4c3731da63c8c6f73d09180707f8cf81e72a7eecdf2cea643a4d51fca9257`
+
+## 1.0.7
+
+Online updates download about 8x faster.
+
+تحميل التحديثات أسرع بحوالي 8 مرات.
+
+sha256 `c4d00751cfacfe7317df5f28d8f1ec82a35e55814c7a9d20175c39d505845b2e`

@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.5",
+ "version": "1.0.7",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.5.ota.bin",
-    "md5": "313f2d3400954db489c610faf8ea512a",
-    "summary": "Photo page: shows the exact reason if the background remover fails.\n||\nصفحة الصور: تعرض السبب الدقيق إذا فشلت إزالة الخلفية."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.7.ota.bin",
+    "md5": "36463acc91b0bc63ac211f6ed1a727fc",
+    "summary": "Online updates download about 8x faster.\n||\nتحميل التحديثات أسرع بحوالي 8 مرات."
    }
   }
  ]
