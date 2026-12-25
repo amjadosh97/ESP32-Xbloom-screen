@@ -94,3 +94,11 @@ Faster pages, new brewing animations and clearer numbers. Brewing survives a sho
 صفحات أسرع وحركات جديدة أثناء التحضير وأرقام أوضح. التحضير يستمر لو انقطع البلوتوث لحظات. إصلاح إعادة التشغيل عند عدم وجود واي فاي.
 
 sha256 `2cd054f333629d63fda1baa449b73eaff5467cd703f2e515047242288bf54a18`
+
+## 1.0.18
+
+Weigh your coffee on the screen before brewing. Type recipe names in Arabic. Same cards, sliders and buttons on every page.
+
+زن البن على الشاشة قبل التحضير. اكتب أسماء الوصفات بالعربية. نفس البطاقات والأزرار في كل الصفحات.
+
+sha256 `259bf23375f8ec96b9c17b58a9c36026d7b01692ad761490a1692d4d401a2f29`

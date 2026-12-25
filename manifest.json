@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.17",
+ "version": "1.0.18",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.17.ota.bin",
-    "md5": "ee313bf4853027f64d6d1a20ad98795a",
-    "summary": "Faster pages, new brewing animations and clearer numbers. Brewing survives a short Bluetooth drop. Fixes restarts when there is no Wi-Fi.\n||\nصفحات أسرع وحركات جديدة أثناء التحضير وأرقام أوضح. التحضير يستمر لو انقطع البلوتوث لحظات. إصلاح إعادة التشغيل عند عدم وجود واي فاي."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.18.ota.bin",
+    "md5": "e08c0b685bece3242334aac7eb2e1ab4",
+    "summary": "Weigh your coffee on the screen before brewing. Type recipe names in Arabic. Same cards, sliders and buttons on every page.\n||\nزن البن على الشاشة قبل التحضير. اكتب أسماء الوصفات بالعربية. نفس البطاقات والأزرار في كل الصفحات."
    }
   }
  ]
