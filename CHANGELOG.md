@@ -86,3 +86,11 @@ Brewing animation: a dripper fills with grounds while grinding and with water wh
 حركة أثناء التحضير: القمع يمتلئ بالبن وقت الطحن وبالماء وقت الصبّ. الحلقة صارت دائرة واحدة متصلة، ووقت الطحن تظهر كمية البن ودرجة الطحن.
 
 sha256 `aa6b1fa36fe388ff52c0b3f953db95078b3411e13f7fd50d5b3841d3258e42e8`
+
+## 1.0.16
+
+Faster pages and new brewing animations. Brewing continues if Bluetooth drops for a moment. Safer Wi-Fi changes and recipe saving. Fixes restarts when the screen has no Wi-Fi, and keeps your brightness setting.
+
+صفحات أسرع وحركات جديدة أثناء التحضير. التحضير يستمر لو انقطع البلوتوث لحظات. تغيير الواي فاي وحفظ الوصفات صار أكثر أماناً. إصلاح إعادة التشغيل عند عدم وجود واي فاي، وحفظ إعداد السطوع.
+
+sha256 `1ff0e12d28fc3eb9ed15c506a83470a7e810b283747267299e2aa12813ff6d52`

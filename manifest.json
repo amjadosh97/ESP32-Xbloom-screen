@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.13",
+ "version": "1.0.16",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.13.ota.bin",
-    "md5": "2fed0cc893de97512ffa865c63eeb254",
-    "summary": "Brewing animation: a dripper fills with grounds while grinding and with water while pouring. The ring is one smooth circle, and the grind shows beans and grind size.\n||\nحركة أثناء التحضير: القمع يمتلئ بالبن وقت الطحن وبالماء وقت الصبّ. الحلقة صارت دائرة واحدة متصلة، ووقت الطحن تظهر كمية البن ودرجة الطحن."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.16.ota.bin",
+    "md5": "46fcdb4b244ce4ab4c8b9e9ca8e08156",
+    "summary": "Faster pages and new brewing animations. Brewing continues if Bluetooth drops for a moment. Safer Wi-Fi changes and recipe saving. Fixes restarts when the screen has no Wi-Fi, and keeps your brightness setting.\n||\nصفحات أسرع وحركات جديدة أثناء التحضير. التحضير يستمر لو انقطع البلوتوث لحظات. تغيير الواي فاي وحفظ الوصفات صار أكثر أماناً. إصلاح إعادة التشغيل عند عدم وجود واي فاي، وحفظ إعداد السطوع."
    }
   }
  ]
