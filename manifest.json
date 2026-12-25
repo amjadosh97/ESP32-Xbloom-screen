@@ -1,13 +1,13 @@
 {
  "name": "xBloom Screen",
- "version": "1.0.13",
+ "version": "1.0.17",
  "builds": [
   {
    "chipFamily": "ESP32-S3",
    "ota": {
-    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.13.ota.bin",
-    "md5": "2fed0cc893de97512ffa865c63eeb254",
-    "summary": "Brewing animation: a dripper fills with grounds while grinding and with water while pouring. The ring is one smooth circle, and the grind shows beans and grind size.\n||\nحركة أثناء التحضير: القمع يمتلئ بالبن وقت الطحن وبالماء وقت الصبّ. الحلقة صارت دائرة واحدة متصلة، ووقت الطحن تظهر كمية البن ودرجة الطحن."
+    "path": "https://raw.githubusercontent.com/amjadosh97/ESP32-Xbloom-screen/main/firmware/xbloom-screen-1.0.17.ota.bin",
+    "md5": "ee313bf4853027f64d6d1a20ad98795a",
+    "summary": "Faster pages, new brewing animations and clearer numbers. Brewing survives a short Bluetooth drop. Fixes restarts when there is no Wi-Fi.\n||\nصفحات أسرع وحركات جديدة أثناء التحضير وأرقام أوضح. التحضير يستمر لو انقطع البلوتوث لحظات. إصلاح إعادة التشغيل عند عدم وجود واي فاي."
    }
   }
  ]
